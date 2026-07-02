@@ -1,0 +1,4 @@
+Placeholder directory for clinical output files and graphics.
+Please capture and place output images here for:
+1. rechart_graphs.png - Analytical Department Pie Graph & Status Bars
+2. rx_prescription_invoice.png - Prescription Rx Print-Ready Layout

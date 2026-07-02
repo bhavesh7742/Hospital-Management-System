@@ -1,0 +1,6 @@
+Placeholder directory for HopeCare UI screenshots.
+Please capture and place screenshots here for:
+1. login_page.png - Login Tab Panel & Registration Page
+2. patient_dashboard.png - Patient Booking & Histograms
+3. doctor_dashboard.png - Doctor EMR & Prescriptions Drawer
+4. admin_dashboard.png - Admin Recharts Charts & Clinicians CRUD

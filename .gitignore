@@ -1,1 +1,42 @@
-node_modules
+# Node dependency directories
+node_modules/
+
+# Environment files and secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+backend/.env
+frontend/.env
+
+# Production / build outputs
+dist/
+build/
+out/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor and IDE configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.eslintcache
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+
+# User uploads and runtime files
+backend/uploads/*
+!backend/uploads/.gitkeep
